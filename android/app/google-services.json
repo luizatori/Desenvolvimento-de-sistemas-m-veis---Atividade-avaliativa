@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "920093384917",
+    "project_id": "swords-and-books",
+    "storage_bucket": "swords-and-books.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:920093384917:android:6a095aff34a26f3804025c",
+        "android_client_info": {
+          "package_name": "com.example.app_swordsandbooks"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBnPm2MzcERs2uo_AV49MjwJd7R_NZTnGg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
